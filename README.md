@@ -1,50 +1,70 @@
-1\. Project Title
+\# E-Commerce Business Dashboard (Work in Progress)
 
 
 
-E-Commerce Business Performance Dashboard (SQL + Power BI)
+\## 📌 Project Status
 
 
 
-2\. Objective
+This project is currently under development. Initial database schema and data import have been completed.
 
 
 
-Explain:
+\## 🧱 Completed So Far
 
 
 
-Analyze sales data
+\* Created database: `ecommerce\_db`
+
+\* Designed and implemented tables:
 
 
 
-Identify trends
+&#x20; \* orders
+
+&#x20; \* customers
+
+&#x20; \* products
+
+&#x20; \* order\_items
+
+&#x20; \* order\_payments
+
+\* Imported dataset into MySQL
 
 
 
-Support decision-making
+\## 🛠 Tools Used
 
 
 
-3\. Tools Used
+\* MySQL
+
+\* SQL
 
 
 
-SQL (PostgreSQL/MySQL)
+\## 🚧 Upcoming Work
 
 
 
-Power BI / Tableau
+\* Data cleaning
+
+\* Table joins and views
+
+\* KPI metrics (Revenue, Orders, AOV)
+
+\* Customer \& product analysis
+
+\* Dashboard creation (Power BI / Tableau)
 
 
 
-GitHub
-
-4. Dataset
+\## 🎯 Goal
 
 
 
-Brazilian E-Commerce Public Dataset by Olist
+To build a complete end-to-end e-commerce analytics dashboard using SQL and visualization tools.
 
 
 
